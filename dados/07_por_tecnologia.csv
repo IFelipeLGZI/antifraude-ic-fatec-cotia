@@ -1,0 +1,7 @@
+tecnologia,estudos,revisoes,sem_vetor_dos_12,metrica_acuracia,metrica_recall,metrica_falso_positivo,metrica_auc,metrica_latencia,qp3_fraude_autorizada,qp4_concept_drift,qp4_tempo_real,qp4_regulatorio,contexto_pix_ou_instantaneo
+biometria_comportamental,58,3,28,26,5,11,4,23,12,18,23,17,2
+device_fingerprinting,28,0,19,12,3,10,2,14,2,13,14,7,0
+grafos,242,28,213,87,54,44,50,77,9,90,77,61,8
+ml_supervisionado,385,130,315,182,90,75,68,135,38,128,135,117,29
+deep_learning,303,80,255,133,76,54,61,106,21,107,106,85,16
+xai,199,35,173,103,50,37,48,68,11,61,68,101,7

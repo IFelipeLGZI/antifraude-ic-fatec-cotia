@@ -1,0 +1,3 @@
+amostra,semente,tamanho,inclusao_correta,tecnologias_exatas,observacoes
+1 (antes da correcao),26,30,28,24,"Erros de inclusao: n235 (fraude contabil) e n219 (artigo conceitual de lavagem via comercio exterior). Rotulos errados: 'graph' casava com 'geographic' (n141), 'manipulat' marcava engenharia social em manipulacao adversarial (n55, n58, n256), GAN nao contava como deep learning (n52). Corrigido no script 05; n235 agora sai por E8 no resumo."
+2 (depois da correcao),7,25,25,23,"Rotulos faltando: deep learning em n309 (LLM) e n674 (GCN). Corrigido no script 05 incluindo LLM e GCN no dicionario."

@@ -1,0 +1,16 @@
+,biometria_comportamental,device_fingerprinting,grafos,ml_supervisionado,deep_learning,xai,total_vetor
+a_engenharia_social,12,2,9,38,21,11,50
+b_clonagem_dispositivo,0,0,0,0,0,0,0
+c_account_takeover,14,4,6,20,15,6,29
+d_abertura_fraudulenta,11,5,14,21,14,7,29
+e_contas_laranja,1,0,8,7,6,3,9
+f_malware,4,0,1,2,2,1,5
+g_sim_swap,1,0,0,0,0,0,1
+h_phishing,3,2,5,21,12,7,25
+i_smishing,0,2,0,4,3,1,5
+j_vishing,0,0,0,1,0,0,1
+k_roubo_identidade,6,0,8,20,16,10,23
+l_deepfake,4,0,1,3,4,3,6
+x_cartao_transacao_generica,10,5,51,158,105,66,188
+y_lavagem_dinheiro,2,0,62,49,43,34,77
+total_tecnologia,58,28,242,385,303,199,565
